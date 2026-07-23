@@ -38,3 +38,8 @@ repos:
     rev: v8.18.2
     hooks:
       - id: gitleaks-system
+os:
+  - repo: pre-commit-hooks（v4.5.0）
+    hooks: trailing-whitespace / end-of-file-fixer /check-yaml / check-added-large-files
+  - repo: gitleaks（v8.18.2）
+    hooks: gitleaks ← protect 模式，只掃這次要 commit 的 diff
